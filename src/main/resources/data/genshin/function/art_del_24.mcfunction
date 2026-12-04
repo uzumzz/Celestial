@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai24_set 0
+scoreboard players set @s genshin_ai24_slot 0
+scoreboard players set @s genshin_ai24_main 0
+scoreboard players set @s genshin_ai24_mv 0
+scoreboard players set @s genshin_ai24_lv 0
+scoreboard players set @s genshin_ai24_n 0
+scoreboard players set @s genshin_ai24_s1 0
+scoreboard players set @s genshin_ai24_v1 0
+scoreboard players set @s genshin_ai24_s2 0
+scoreboard players set @s genshin_ai24_v2 0
+scoreboard players set @s genshin_ai24_s3 0
+scoreboard players set @s genshin_ai24_v3 0
+scoreboard players set @s genshin_ai24_s4 0
+scoreboard players set @s genshin_ai24_v4 0
+scoreboard players set @s genshin_ai24_eqby 0
+scoreboard players set @s genshin_ai24_kind 0

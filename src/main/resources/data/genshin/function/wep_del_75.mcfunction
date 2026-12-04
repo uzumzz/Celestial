@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi75_id 0
+scoreboard players set @s genshin_wi75_lv 0
+scoreboard players set @s genshin_wi75_asc 0
+scoreboard players set @s genshin_wi75_ref 0
+scoreboard players set @s genshin_wi75_atk 0
+scoreboard players set @s genshin_wi75_sub 0
+scoreboard players set @s genshin_wi75_sid 0
+scoreboard players set @s genshin_wi75_eqby 0
+scoreboard players set @s genshin_wi75_rar 0
+scoreboard players set @s genshin_wi75_wtype 0

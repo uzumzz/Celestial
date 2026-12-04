@@ -1,0 +1,483 @@
+{
+  "width": 280,
+  "height": 116,
+  "background": {
+    "type": "palladium:texture",
+    "texture": "genshin:textures/gui/panel_280x116.png",
+    "width": 280,
+    "height": 116
+  },
+  "widgets": [
+    {
+      "type": "palladium:text",
+      "text": "Roster",
+      "color": "#f0c75e",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Page 1/1",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 210,
+        "y": 0,
+        "width": 56,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:colored_rectangle",
+      "color": "#8a6d1f",
+      "properties": {
+        "alignment": "top_left",
+        "y": 12,
+        "width": 266,
+        "height": 1
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_50x58.png",
+          "width": 50,
+          "height": 58
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_50x58_hot.png",
+          "width": 50,
+          "height": 58
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 18,
+        "width": 50,
+        "height": 58
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:cs_amber_attributes"
+      }
+    },
+    {
+      "type": "palladium:colored_rectangle",
+      "color": "#e8472b",
+      "properties": {
+        "alignment": "top_left",
+        "x": 2,
+        "y": 20,
+        "width": 46,
+        "height": 3
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 17,
+        "y": 29,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#e8472b",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 3,
+        "y": 51,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "In team",
+      "color": "#7be07b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 3,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_amber"
+          },
+          "operator": "equals",
+          "compare_to": "team"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Owned",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 3,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_amber"
+          },
+          "operator": "equals",
+          "compare_to": "owned"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Locked",
+      "color": "#e07b7b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 3,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_amber"
+          },
+          "operator": "equals",
+          "compare_to": "locked"
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_50x58.png",
+          "width": 50,
+          "height": 58
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_50x58_hot.png",
+          "width": 50,
+          "height": 58
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 54,
+        "y": 18,
+        "width": 50,
+        "height": 58
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:cs_barbara_attributes"
+      }
+    },
+    {
+      "type": "palladium:colored_rectangle",
+      "color": "#3aa0ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 56,
+        "y": 20,
+        "width": 46,
+        "height": 3
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 71,
+        "y": 29,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#3aa0ff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 57,
+        "y": 51,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "In team",
+      "color": "#7be07b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 57,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "team"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Owned",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 57,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "owned"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Locked",
+      "color": "#e07b7b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 57,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "locked"
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_50x58.png",
+          "width": 50,
+          "height": 58
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_50x58_hot.png",
+          "width": 50,
+          "height": 58
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 108,
+        "y": 18,
+        "width": 50,
+        "height": 58
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:cs_fischl_attributes"
+      }
+    },
+    {
+      "type": "palladium:colored_rectangle",
+      "color": "#b46bff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 110,
+        "y": 20,
+        "width": 46,
+        "height": 3
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_26.png",
+      "texture_width": 26,
+      "texture_height": 26,
+      "properties": {
+        "alignment": "top_left",
+        "x": 120,
+        "y": 24,
+        "width": 26,
+        "height": 26
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#b46bff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 111,
+        "y": 51,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "In team",
+      "color": "#7be07b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 111,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "team"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Owned",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 111,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "owned"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Locked",
+      "color": "#e07b7b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 111,
+        "y": 64,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "locked"
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Back",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_80x20.png",
+          "width": 80,
+          "height": 20
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_80x20_hot.png",
+          "width": 80,
+          "height": 20
+        }
+      },
+      "properties": {
+        "alignment": "bottom_left",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 20
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:paimon"
+      }
+    }
+  ]
+}

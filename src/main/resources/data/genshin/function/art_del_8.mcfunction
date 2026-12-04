@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai8_set 0
+scoreboard players set @s genshin_ai8_slot 0
+scoreboard players set @s genshin_ai8_main 0
+scoreboard players set @s genshin_ai8_mv 0
+scoreboard players set @s genshin_ai8_lv 0
+scoreboard players set @s genshin_ai8_n 0
+scoreboard players set @s genshin_ai8_s1 0
+scoreboard players set @s genshin_ai8_v1 0
+scoreboard players set @s genshin_ai8_s2 0
+scoreboard players set @s genshin_ai8_v2 0
+scoreboard players set @s genshin_ai8_s3 0
+scoreboard players set @s genshin_ai8_v3 0
+scoreboard players set @s genshin_ai8_s4 0
+scoreboard players set @s genshin_ai8_v4 0
+scoreboard players set @s genshin_ai8_eqby 0
+scoreboard players set @s genshin_ai8_kind 0

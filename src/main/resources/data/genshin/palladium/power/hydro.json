@@ -1,0 +1,261 @@
+{
+  "name": "Hydro Vision",
+  "icon": "minecraft:heart_of_the_sea",
+  "abilities": {
+    "hydro_hit": {
+      "type": "palladium:action_on_hit",
+      "direct_only": false,
+      "action": {
+        "type": "palladium:conditional",
+        "condition": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:aura"
+          },
+          "operator": "equals",
+          "compare_to": "pyro"
+        },
+        "on_true": [
+          {
+            "type": "palladium:run_command",
+            "command": "damage @s 6 minecraft:magic by @p"
+          },
+          {
+            "type": "palladium:run_command",
+            "command": "particle minecraft:cloud ~ ~1 ~ 0.3 0.5 0.3 0.05 25"
+          },
+          {
+            "type": "palladium:set_data_attachment",
+            "attachment": "genshin:aura",
+            "value": "none"
+          },
+          {
+            "type": "palladium:run_command",
+            "command": "scoreboard players set @s genshin_aura_age -1"
+          },
+          {
+            "type": "palladium:run_command",
+            "command": "execute on passengers if entity @s[type=minecraft:item_display,tag=genshin_mark] run kill @s"
+          }
+        ],
+        "on_false": {
+          "type": "palladium:conditional",
+          "condition": {
+            "type": "palladium:string_comparison",
+            "value": {
+              "type": "palladium:string_data_attachment",
+              "attachment": "genshin:aura"
+            },
+            "operator": "equals",
+            "compare_to": "electro"
+          },
+          "on_true": [
+            {
+              "type": "palladium:run_command",
+              "command": "execute unless entity @a[tag=genshin_moonsign,distance=..32] run damage @s 4 minecraft:lightning_bolt by @p"
+            },
+            {
+              "type": "palladium:run_command",
+              "command": "execute unless entity @a[tag=genshin_moonsign,distance=..32] run particle minecraft:electric_spark ~ ~1 ~ 0.4 0.6 0.4 0.2 30"
+            },
+            {
+              "type": "palladium:run_command",
+              "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run damage @s 10 minecraft:lightning_bolt by @p"
+            },
+            {
+              "type": "palladium:run_command",
+              "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run particle minecraft:electric_spark ~ ~1 ~ 0.6 0.9 0.6 0.3 60"
+            },
+            {
+              "type": "palladium:run_command",
+              "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run particle minecraft:end_rod ~ ~2 ~ 0.4 0.4 0.4 0.05 15"
+            },
+            {
+              "type": "palladium:set_data_attachment",
+              "attachment": "genshin:aura",
+              "value": "none"
+            },
+            {
+              "type": "palladium:run_command",
+              "command": "scoreboard players set @s genshin_aura_age -1"
+            },
+            {
+              "type": "palladium:run_command",
+              "command": "execute on passengers if entity @s[type=minecraft:item_display,tag=genshin_mark] run kill @s"
+            }
+          ],
+          "on_false": {
+            "type": "palladium:conditional",
+            "condition": {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:aura"
+              },
+              "operator": "equals",
+              "compare_to": "cryo"
+            },
+            "on_true": [
+              {
+                "type": "palladium:run_command",
+                "command": "effect give @s minecraft:slowness 4 6 true"
+              },
+              {
+                "type": "palladium:run_command",
+                "command": "particle minecraft:snowflake ~ ~1 ~ 0.4 0.6 0.4 0.02 30"
+              },
+              {
+                "type": "palladium:set_data_attachment",
+                "attachment": "genshin:aura",
+                "value": "frozen"
+              },
+              {
+                "type": "palladium:run_command",
+                "command": "scoreboard players set @s genshin_aura_age 0"
+              },
+              {
+                "type": "palladium:run_command",
+                "command": "execute on passengers if entity @s[type=minecraft:item_display,tag=genshin_mark] run kill @s"
+              },
+              {
+                "type": "palladium:run_command",
+                "command": "execute unless entity @s[type=minecraft:player] run summon minecraft:item_display ~ ~ ~ {Tags:[\"genshin_mark\",\"genshin_new\"],item:{id:\"minecraft:packed_ice\",count:1},item_display:\"fixed\",billboard:\"center\",brightness:{block:15,sky:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0.55f,0f],scale:[0.45f,0.45f,0.45f]}}"
+              },
+              {
+                "type": "palladium:run_command",
+                "command": "execute unless entity @s[type=minecraft:player] run ride @n[type=minecraft:item_display,tag=genshin_new,distance=..3] mount @s"
+              },
+              {
+                "type": "palladium:run_command",
+                "command": "tag @n[type=minecraft:item_display,tag=genshin_new,distance=..3] remove genshin_new"
+              }
+            ],
+            "on_false": {
+              "type": "palladium:conditional",
+              "condition": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:aura"
+                },
+                "operator": "equals",
+                "compare_to": "dendro"
+              },
+              "on_true": [
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute unless entity @a[tag=genshin_moonsign,distance=..32] run summon minecraft:armor_stand ~ ~ ~ {Invisible:1b,Small:1b,NoGravity:1b,Silent:1b,Glowing:1b,Tags:[\"genshin_core\",\"genshin_core_new\"]}"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute unless entity @a[tag=genshin_moonsign,distance=..32] run item replace entity @n[type=minecraft:armor_stand,tag=genshin_core_new,distance=..3] armor.head with minecraft:slime_ball"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute unless entity @a[tag=genshin_moonsign,distance=..32] run tag @n[type=minecraft:armor_stand,tag=genshin_core_new,distance=..3] remove genshin_core_new"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute unless entity @a[tag=genshin_moonsign,distance=..32] run particle minecraft:happy_villager ~ ~1 ~ 0.4 0.6 0.4 0.02 25"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run damage @s 10 minecraft:magic by @p"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run execute at @s run effect give @p[distance=..10] minecraft:regeneration 5 1"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run particle minecraft:end_rod ~ ~1 ~ 0.4 0.6 0.4 0.05 25"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute if entity @a[tag=genshin_moonsign,distance=..32] run particle minecraft:happy_villager ~ ~1 ~ 0.5 0.7 0.5 0.02 30"
+                },
+                {
+                  "type": "palladium:set_data_attachment",
+                  "attachment": "genshin:aura",
+                  "value": "none"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "scoreboard players set @s genshin_aura_age -1"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute on passengers if entity @s[type=minecraft:item_display,tag=genshin_mark] run kill @s"
+                }
+              ],
+              "on_false": [
+                {
+                  "type": "palladium:set_data_attachment",
+                  "attachment": "genshin:aura",
+                  "value": "hydro"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "scoreboard players set @s genshin_aura_age 0"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute on passengers if entity @s[type=minecraft:item_display,tag=genshin_mark] run kill @s"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute unless entity @s[type=minecraft:player] run summon minecraft:item_display ~ ~ ~ {Tags:[\"genshin_mark\",\"genshin_new\"],item:{id:\"minecraft:heart_of_the_sea\",count:1},item_display:\"fixed\",billboard:\"center\",brightness:{block:15,sky:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0.55f,0f],scale:[0.45f,0.45f,0.45f]}}"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "execute unless entity @s[type=minecraft:player] run ride @n[type=minecraft:item_display,tag=genshin_new,distance=..3] mount @s"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "tag @n[type=minecraft:item_display,tag=genshin_new,distance=..3] remove genshin_new"
+                },
+                {
+                  "type": "palladium:run_command",
+                  "command": "particle minecraft:falling_water ~ ~1 ~ 0.3 0.5 0.3 0.02 15"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "grant_tag": {
+      "type": "palladium:command",
+      "first_tick_commands": "tag @s add genshin_hydro"
+    },
+    "aura_cleanup_0": {
+      "type": "palladium:command",
+      "commands": "tag @e[type=minecraft:item_display,tag=genshin_mark,distance=..48] add genshin_orphan",
+      "properties": {
+        "hidden_in_gui": true
+      }
+    },
+    "aura_cleanup_1": {
+      "type": "palladium:command",
+      "commands": "execute as @e[type=!minecraft:item_display,type=!minecraft:player,distance=..48] on passengers run tag @s remove genshin_orphan",
+      "properties": {
+        "hidden_in_gui": true
+      }
+    },
+    "aura_cleanup_2": {
+      "type": "palladium:command",
+      "commands": "kill @e[type=minecraft:item_display,tag=genshin_orphan,distance=..48]",
+      "properties": {
+        "hidden_in_gui": true
+      }
+    },
+    "aura_cleanup_3": {
+      "type": "palladium:command",
+      "commands": "execute at @e[type=minecraft:armor_stand,tag=genshin_core,distance=..48] run particle minecraft:happy_villager ~ ~0.8 ~ 0.15 0.15 0.15 0 1",
+      "properties": {
+        "hidden_in_gui": true
+      }
+    }
+  }
+}

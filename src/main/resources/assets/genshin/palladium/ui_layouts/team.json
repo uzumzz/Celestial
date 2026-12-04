@@ -1,0 +1,6254 @@
+{
+  "width": 280,
+  "height": 130,
+  "background": {
+    "type": "palladium:texture",
+    "texture": "genshin:textures/gui/panel_280x130.png",
+    "width": 280,
+    "height": 130
+  },
+  "widgets": [
+    {
+      "type": "palladium:text",
+      "text": "Party Setup (max 4)",
+      "color": "#f0c75e",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 0,
+        "width": 170,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:colored_rectangle",
+      "color": "#8a6d1f",
+      "properties": {
+        "alignment": "top_left",
+        "y": 12,
+        "width": 266,
+        "height": 1
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Amber (Pyro)",
+      "close_on_press": false,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_130x20.png",
+          "width": 130,
+          "height": 20
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_130x20_hot.png",
+          "width": 130,
+          "height": 20
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 18,
+        "width": 130,
+        "height": 20
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger genshin_pick set 1"
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "In team",
+      "color": "#7be07b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 24,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_amber"
+          },
+          "operator": "equals",
+          "compare_to": "team"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Not in team",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 24,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_amber"
+          },
+          "operator": "equals",
+          "compare_to": "owned"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Not owned",
+      "color": "#e07b7b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 24,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_amber"
+          },
+          "operator": "equals",
+          "compare_to": "locked"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Active",
+      "color": "#f0c75e",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 194,
+        "y": 24,
+        "width": 36,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_amber"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Lv",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 234,
+        "y": 24,
+        "width": 14,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "0",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 0
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "1",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 1
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "2",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 2
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "3",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 3
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "4",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 4
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "5",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 5
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "6",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 6
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "7",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 7
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "8",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 8
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "9",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 9
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "10",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 10
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "11",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 11
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "12",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 12
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "13",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 13
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "14",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 14
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "15",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 15
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "16",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 16
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "17",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 17
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "18",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 18
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "19",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 19
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "20",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 20
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "21",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 21
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "22",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 22
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "23",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 23
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "24",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 24
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "25",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 25
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "26",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 26
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "27",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 27
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "28",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 28
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "29",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 29
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "30",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 30
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "31",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 31
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "32",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 32
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "33",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 33
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "34",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 34
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "35",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 35
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "36",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 36
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "37",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 37
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "38",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 38
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "39",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 39
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "40",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 40
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "41",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 41
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "42",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 42
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "43",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 43
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "44",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 44
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "45",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 45
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "46",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 46
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "47",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 47
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "48",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 48
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "49",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 49
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "50",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 50
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "51",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 51
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "52",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 52
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "53",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 53
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "54",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 54
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "55",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 55
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "56",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 56
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "57",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 57
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "58",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 58
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "59",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 59
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "60",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 60
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "61",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 61
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "62",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 62
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "63",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 63
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "64",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 64
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "65",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 65
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "66",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 66
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "67",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 67
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "68",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 68
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "69",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 69
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "70",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 70
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "71",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 71
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "72",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 72
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "73",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 73
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "74",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 74
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "75",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 75
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "76",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 76
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "77",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 77
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "78",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 78
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "79",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 79
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "80",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 80
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "81",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 81
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "82",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 82
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "83",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 83
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "84",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 84
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "85",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 85
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "86",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 86
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "87",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 87
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "88",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 88
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "89",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 89
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90+",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 24,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_amber",
+            "fallback": 0
+          },
+          "operator": ">",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Barbara (Hydro)",
+      "close_on_press": false,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_130x20.png",
+          "width": 130,
+          "height": 20
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_130x20_hot.png",
+          "width": 130,
+          "height": 20
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 42,
+        "width": 130,
+        "height": 20
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger genshin_pick set 2"
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "In team",
+      "color": "#7be07b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 48,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "team"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Not in team",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 48,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "owned"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Not owned",
+      "color": "#e07b7b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 48,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "locked"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Active",
+      "color": "#f0c75e",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 194,
+        "y": 48,
+        "width": 36,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Lv",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 234,
+        "y": 48,
+        "width": 14,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "0",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 0
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "1",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 1
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "2",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 2
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "3",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 3
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "4",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 4
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "5",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 5
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "6",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 6
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "7",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 7
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "8",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 8
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "9",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 9
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "10",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 10
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "11",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 11
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "12",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 12
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "13",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 13
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "14",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 14
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "15",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 15
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "16",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 16
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "17",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 17
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "18",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 18
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "19",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 19
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "20",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 20
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "21",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 21
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "22",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 22
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "23",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 23
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "24",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 24
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "25",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 25
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "26",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 26
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "27",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 27
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "28",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 28
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "29",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 29
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "30",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 30
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "31",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 31
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "32",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 32
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "33",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 33
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "34",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 34
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "35",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 35
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "36",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 36
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "37",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 37
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "38",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 38
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "39",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 39
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "40",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 40
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "41",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 41
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "42",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 42
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "43",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 43
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "44",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 44
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "45",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 45
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "46",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 46
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "47",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 47
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "48",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 48
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "49",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 49
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "50",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 50
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "51",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 51
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "52",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 52
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "53",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 53
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "54",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 54
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "55",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 55
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "56",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 56
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "57",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 57
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "58",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 58
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "59",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 59
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "60",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 60
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "61",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 61
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "62",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 62
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "63",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 63
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "64",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 64
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "65",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 65
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "66",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 66
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "67",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 67
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "68",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 68
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "69",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 69
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "70",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 70
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "71",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 71
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "72",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 72
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "73",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 73
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "74",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 74
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "75",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 75
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "76",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 76
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "77",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 77
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "78",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 78
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "79",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 79
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "80",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 80
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "81",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 81
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "82",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 82
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "83",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 83
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "84",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 84
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "85",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 85
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "86",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 86
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "87",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 87
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "88",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 88
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "89",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 89
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90+",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 48,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_barbara",
+            "fallback": 0
+          },
+          "operator": ">",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Fischl (Electro)",
+      "close_on_press": false,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_130x20.png",
+          "width": 130,
+          "height": 20
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_130x20_hot.png",
+          "width": 130,
+          "height": 20
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 66,
+        "width": 130,
+        "height": 20
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger genshin_pick set 3"
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "In team",
+      "color": "#7be07b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 72,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "team"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Not in team",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 72,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "owned"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Not owned",
+      "color": "#e07b7b",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 136,
+        "y": 72,
+        "width": 60,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:status_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "locked"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Active",
+      "color": "#f0c75e",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 194,
+        "y": 72,
+        "width": 36,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Lv",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 234,
+        "y": 72,
+        "width": 14,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "0",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 0
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "1",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 1
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "2",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 2
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "3",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 3
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "4",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 4
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "5",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 5
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "6",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 6
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "7",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 7
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "8",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 8
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "9",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 9
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "10",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 10
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "11",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 11
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "12",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 12
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "13",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 13
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "14",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 14
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "15",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 15
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "16",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 16
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "17",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 17
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "18",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 18
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "19",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 19
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "20",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 20
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "21",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 21
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "22",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 22
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "23",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 23
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "24",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 24
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "25",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 25
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "26",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 26
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "27",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 27
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "28",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 28
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "29",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 29
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "30",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 30
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "31",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 31
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "32",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 32
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "33",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 33
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "34",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 34
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "35",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 35
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "36",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 36
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "37",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 37
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "38",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 38
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "39",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 39
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "40",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 40
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "41",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 41
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "42",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 42
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "43",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 43
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "44",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 44
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "45",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 45
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "46",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 46
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "47",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 47
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "48",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 48
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "49",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 49
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "50",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 50
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "51",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 51
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "52",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 52
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "53",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 53
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "54",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 54
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "55",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 55
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "56",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 56
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "57",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 57
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "58",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 58
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "59",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 59
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "60",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 60
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "61",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 61
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "62",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 62
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "63",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 63
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "64",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 64
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "65",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 65
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "66",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 66
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "67",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 67
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "68",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 68
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "69",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 69
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "70",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 70
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "71",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 71
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "72",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 72
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "73",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 73
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "74",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 74
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "75",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 75
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "76",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 76
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "77",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 77
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "78",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 78
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "79",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 79
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "80",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 80
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "81",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 81
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "82",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 82
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "83",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 83
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "84",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 84
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "85",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 85
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "86",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 86
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "87",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 87
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "88",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 88
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "89",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 89
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90+",
+      "color": "#e8e8e8",
+      "properties": {
+        "alignment": "top_left",
+        "x": 248,
+        "y": 72,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:lv_fischl",
+            "fallback": 0
+          },
+          "operator": ">",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Back",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_80x20.png",
+          "width": 80,
+          "height": 20
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_80x20_hot.png",
+          "width": 80,
+          "height": 20
+        }
+      },
+      "properties": {
+        "alignment": "bottom_left",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 20
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:paimon"
+      }
+    }
+  ]
+}

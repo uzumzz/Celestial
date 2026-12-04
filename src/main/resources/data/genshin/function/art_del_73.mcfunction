@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai73_set 0
+scoreboard players set @s genshin_ai73_slot 0
+scoreboard players set @s genshin_ai73_main 0
+scoreboard players set @s genshin_ai73_mv 0
+scoreboard players set @s genshin_ai73_lv 0
+scoreboard players set @s genshin_ai73_n 0
+scoreboard players set @s genshin_ai73_s1 0
+scoreboard players set @s genshin_ai73_v1 0
+scoreboard players set @s genshin_ai73_s2 0
+scoreboard players set @s genshin_ai73_v2 0
+scoreboard players set @s genshin_ai73_s3 0
+scoreboard players set @s genshin_ai73_v3 0
+scoreboard players set @s genshin_ai73_s4 0
+scoreboard players set @s genshin_ai73_v4 0
+scoreboard players set @s genshin_ai73_eqby 0
+scoreboard players set @s genshin_ai73_kind 0

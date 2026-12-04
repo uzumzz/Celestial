@@ -1,0 +1,364 @@
+{
+  "width": 360,
+  "height": 230,
+  "background": {
+    "type": "palladium:texture",
+    "texture": "genshin:textures/gui/panel_360x230.png",
+    "width": 360,
+    "height": 230
+  },
+  "widgets": [
+    {
+      "type": "palladium:text",
+      "text": "Handbook - Elemental Reactions",
+      "color": "#f0c75e",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 0,
+        "width": 240,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:colored_rectangle",
+      "color": "#8a6d1f",
+      "properties": {
+        "alignment": "top_left",
+        "y": 12,
+        "width": 346,
+        "height": 1
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Hit a mob with one element, then another. Auras fade after 10 s.",
+      "color": "#9aa3b8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 18,
+        "width": 340,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Vaporize (2x): Hydro > Pyro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 34,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Vaporize (1.5x): Pyro > Hydro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 46,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Melt (2x): Pyro > Cryo",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 58,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Melt (1.5x): Cryo > Pyro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 70,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Overloaded: Pyro + Electro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 82,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Superconduct: Cryo + Electro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 94,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Electro-Charged: Hydro + Electro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 106,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Frozen: Hydro + Cryo",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 118,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Shatter: Geo on Frozen",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 130,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Burning: Dendro + Pyro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 34,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Bloom: Dendro + Hydro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 46,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Quicken: Dendro + Electro",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 58,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Aggravate: Electro on Quicken",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 70,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Spread: Dendro on Quicken",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 82,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Swirl: Anemo + element",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 94,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Crystallize: Geo + element",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 106,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Hyperbloom: Electro hits a Core",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 118,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Burgeon: Pyro hits a Core",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 176,
+        "y": 130,
+        "width": 172,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Tag genshin_stellar nearby upgrades: Stellar-Conduct,",
+      "color": "#7bc4ff",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 148,
+        "width": 340,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Stellar Swirl",
+      "color": "#7bc4ff",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 158,
+        "width": 340,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Tag genshin_moonsign nearby upgrades: Lunar-Charged,",
+      "color": "#c79bff",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 168,
+        "width": 340,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Lunar-Bloom, Lunar-Crystallize",
+      "color": "#c79bff",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 178,
+        "width": 340,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Back",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_80x20.png",
+          "width": 80,
+          "height": 20
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/tile_80x20_hot.png",
+          "width": 80,
+          "height": 20
+        }
+      },
+      "properties": {
+        "alignment": "bottom_left",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 20
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:paimon"
+      }
+    }
+  ]
+}

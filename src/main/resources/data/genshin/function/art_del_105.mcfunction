@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai105_set 0
+scoreboard players set @s genshin_ai105_slot 0
+scoreboard players set @s genshin_ai105_main 0
+scoreboard players set @s genshin_ai105_mv 0
+scoreboard players set @s genshin_ai105_lv 0
+scoreboard players set @s genshin_ai105_n 0
+scoreboard players set @s genshin_ai105_s1 0
+scoreboard players set @s genshin_ai105_v1 0
+scoreboard players set @s genshin_ai105_s2 0
+scoreboard players set @s genshin_ai105_v2 0
+scoreboard players set @s genshin_ai105_s3 0
+scoreboard players set @s genshin_ai105_v3 0
+scoreboard players set @s genshin_ai105_s4 0
+scoreboard players set @s genshin_ai105_v4 0
+scoreboard players set @s genshin_ai105_eqby 0
+scoreboard players set @s genshin_ai105_kind 0

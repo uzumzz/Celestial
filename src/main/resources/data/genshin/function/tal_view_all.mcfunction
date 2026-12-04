@@ -1,0 +1,3 @@
+function genshin:tal_view_amber
+function genshin:tal_view_barbara
+function genshin:tal_view_fischl

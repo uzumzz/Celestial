@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai31_set 0
+scoreboard players set @s genshin_ai31_slot 0
+scoreboard players set @s genshin_ai31_main 0
+scoreboard players set @s genshin_ai31_mv 0
+scoreboard players set @s genshin_ai31_lv 0
+scoreboard players set @s genshin_ai31_n 0
+scoreboard players set @s genshin_ai31_s1 0
+scoreboard players set @s genshin_ai31_v1 0
+scoreboard players set @s genshin_ai31_s2 0
+scoreboard players set @s genshin_ai31_v2 0
+scoreboard players set @s genshin_ai31_s3 0
+scoreboard players set @s genshin_ai31_v3 0
+scoreboard players set @s genshin_ai31_s4 0
+scoreboard players set @s genshin_ai31_v4 0
+scoreboard players set @s genshin_ai31_eqby 0
+scoreboard players set @s genshin_ai31_kind 0

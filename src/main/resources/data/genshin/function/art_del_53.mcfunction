@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai53_set 0
+scoreboard players set @s genshin_ai53_slot 0
+scoreboard players set @s genshin_ai53_main 0
+scoreboard players set @s genshin_ai53_mv 0
+scoreboard players set @s genshin_ai53_lv 0
+scoreboard players set @s genshin_ai53_n 0
+scoreboard players set @s genshin_ai53_s1 0
+scoreboard players set @s genshin_ai53_v1 0
+scoreboard players set @s genshin_ai53_s2 0
+scoreboard players set @s genshin_ai53_v2 0
+scoreboard players set @s genshin_ai53_s3 0
+scoreboard players set @s genshin_ai53_v3 0
+scoreboard players set @s genshin_ai53_s4 0
+scoreboard players set @s genshin_ai53_v4 0
+scoreboard players set @s genshin_ai53_eqby 0
+scoreboard players set @s genshin_ai53_kind 0

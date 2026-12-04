@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai36_set 0
+scoreboard players set @s genshin_ai36_slot 0
+scoreboard players set @s genshin_ai36_main 0
+scoreboard players set @s genshin_ai36_mv 0
+scoreboard players set @s genshin_ai36_lv 0
+scoreboard players set @s genshin_ai36_n 0
+scoreboard players set @s genshin_ai36_s1 0
+scoreboard players set @s genshin_ai36_v1 0
+scoreboard players set @s genshin_ai36_s2 0
+scoreboard players set @s genshin_ai36_v2 0
+scoreboard players set @s genshin_ai36_s3 0
+scoreboard players set @s genshin_ai36_v3 0
+scoreboard players set @s genshin_ai36_s4 0
+scoreboard players set @s genshin_ai36_v4 0
+scoreboard players set @s genshin_ai36_eqby 0
+scoreboard players set @s genshin_ai36_kind 0

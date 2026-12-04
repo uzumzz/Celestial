@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai74_set 0
+scoreboard players set @s genshin_ai74_slot 0
+scoreboard players set @s genshin_ai74_main 0
+scoreboard players set @s genshin_ai74_mv 0
+scoreboard players set @s genshin_ai74_lv 0
+scoreboard players set @s genshin_ai74_n 0
+scoreboard players set @s genshin_ai74_s1 0
+scoreboard players set @s genshin_ai74_v1 0
+scoreboard players set @s genshin_ai74_s2 0
+scoreboard players set @s genshin_ai74_v2 0
+scoreboard players set @s genshin_ai74_s3 0
+scoreboard players set @s genshin_ai74_v3 0
+scoreboard players set @s genshin_ai74_s4 0
+scoreboard players set @s genshin_ai74_v4 0
+scoreboard players set @s genshin_ai74_eqby 0
+scoreboard players set @s genshin_ai74_kind 0

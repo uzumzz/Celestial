@@ -1,0 +1,10 @@
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull
+function genshin:cpull

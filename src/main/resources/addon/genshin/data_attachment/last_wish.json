@@ -1,0 +1,5 @@
+{
+  "type": "palladium:string",
+  "sync_with": "self",
+  "copy_on_death": true
+}

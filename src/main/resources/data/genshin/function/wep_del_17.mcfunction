@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi17_id 0
+scoreboard players set @s genshin_wi17_lv 0
+scoreboard players set @s genshin_wi17_asc 0
+scoreboard players set @s genshin_wi17_ref 0
+scoreboard players set @s genshin_wi17_atk 0
+scoreboard players set @s genshin_wi17_sub 0
+scoreboard players set @s genshin_wi17_sid 0
+scoreboard players set @s genshin_wi17_eqby 0
+scoreboard players set @s genshin_wi17_rar 0
+scoreboard players set @s genshin_wi17_wtype 0

@@ -1,0 +1,3 @@
+function genshin:art_recalc_all
+function genshin:art_eqby
+function genshin:art_sel_refresh

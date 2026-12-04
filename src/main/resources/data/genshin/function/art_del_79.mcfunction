@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai79_set 0
+scoreboard players set @s genshin_ai79_slot 0
+scoreboard players set @s genshin_ai79_main 0
+scoreboard players set @s genshin_ai79_mv 0
+scoreboard players set @s genshin_ai79_lv 0
+scoreboard players set @s genshin_ai79_n 0
+scoreboard players set @s genshin_ai79_s1 0
+scoreboard players set @s genshin_ai79_v1 0
+scoreboard players set @s genshin_ai79_s2 0
+scoreboard players set @s genshin_ai79_v2 0
+scoreboard players set @s genshin_ai79_s3 0
+scoreboard players set @s genshin_ai79_v3 0
+scoreboard players set @s genshin_ai79_s4 0
+scoreboard players set @s genshin_ai79_v4 0
+scoreboard players set @s genshin_ai79_eqby 0
+scoreboard players set @s genshin_ai79_kind 0

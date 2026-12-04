@@ -1,0 +1,4 @@
+function genshin:wep_start_all
+function genshin:art_recalc_amber
+function genshin:art_recalc_barbara
+function genshin:art_recalc_fischl

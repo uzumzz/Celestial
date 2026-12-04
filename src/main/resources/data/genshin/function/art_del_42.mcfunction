@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai42_set 0
+scoreboard players set @s genshin_ai42_slot 0
+scoreboard players set @s genshin_ai42_main 0
+scoreboard players set @s genshin_ai42_mv 0
+scoreboard players set @s genshin_ai42_lv 0
+scoreboard players set @s genshin_ai42_n 0
+scoreboard players set @s genshin_ai42_s1 0
+scoreboard players set @s genshin_ai42_v1 0
+scoreboard players set @s genshin_ai42_s2 0
+scoreboard players set @s genshin_ai42_v2 0
+scoreboard players set @s genshin_ai42_s3 0
+scoreboard players set @s genshin_ai42_v3 0
+scoreboard players set @s genshin_ai42_s4 0
+scoreboard players set @s genshin_ai42_v4 0
+scoreboard players set @s genshin_ai42_eqby 0
+scoreboard players set @s genshin_ai42_kind 0

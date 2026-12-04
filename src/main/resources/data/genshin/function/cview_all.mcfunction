@@ -1,0 +1,3 @@
+function genshin:cview_amber
+function genshin:cview_barbara
+function genshin:cview_fischl

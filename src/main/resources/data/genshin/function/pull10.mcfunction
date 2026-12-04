@@ -1,0 +1,10 @@
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull
+function genshin:pull

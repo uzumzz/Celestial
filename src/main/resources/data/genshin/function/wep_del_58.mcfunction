@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi58_id 0
+scoreboard players set @s genshin_wi58_lv 0
+scoreboard players set @s genshin_wi58_asc 0
+scoreboard players set @s genshin_wi58_ref 0
+scoreboard players set @s genshin_wi58_atk 0
+scoreboard players set @s genshin_wi58_sub 0
+scoreboard players set @s genshin_wi58_sid 0
+scoreboard players set @s genshin_wi58_eqby 0
+scoreboard players set @s genshin_wi58_rar 0
+scoreboard players set @s genshin_wi58_wtype 0

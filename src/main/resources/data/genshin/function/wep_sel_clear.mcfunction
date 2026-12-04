@@ -1,0 +1,17 @@
+scoreboard players set @s genshin_wsl_id 0
+scoreboard players set @s genshin_wsl_lv 0
+scoreboard players set @s genshin_wsl_cap 0
+scoreboard players set @s genshin_wsl_asc 0
+scoreboard players set @s genshin_wsl_ref 0
+scoreboard players set @s genshin_wsl_rar 0
+scoreboard players set @s genshin_wsl_wtype 0
+scoreboard players set @s genshin_wsl_atk 0
+scoreboard players set @s genshin_wsl_sid 0
+scoreboard players set @s genshin_wsl_subw 0
+scoreboard players set @s genshin_wsl_subt 0
+scoreboard players set @s genshin_wsl_eqby 0
+scoreboard players set @s genshin_wsl_cost 0
+scoreboard players set @s genshin_wsl_ascost 0
+scoreboard players set @s genshin_wsl_state 0
+scoreboard players set @s genshin_wsl_refst 0
+scoreboard players set @s genshin_wsl_pv 0

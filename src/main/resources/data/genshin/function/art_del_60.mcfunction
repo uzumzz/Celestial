@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai60_set 0
+scoreboard players set @s genshin_ai60_slot 0
+scoreboard players set @s genshin_ai60_main 0
+scoreboard players set @s genshin_ai60_mv 0
+scoreboard players set @s genshin_ai60_lv 0
+scoreboard players set @s genshin_ai60_n 0
+scoreboard players set @s genshin_ai60_s1 0
+scoreboard players set @s genshin_ai60_v1 0
+scoreboard players set @s genshin_ai60_s2 0
+scoreboard players set @s genshin_ai60_v2 0
+scoreboard players set @s genshin_ai60_s3 0
+scoreboard players set @s genshin_ai60_v3 0
+scoreboard players set @s genshin_ai60_s4 0
+scoreboard players set @s genshin_ai60_v4 0
+scoreboard players set @s genshin_ai60_eqby 0
+scoreboard players set @s genshin_ai60_kind 0

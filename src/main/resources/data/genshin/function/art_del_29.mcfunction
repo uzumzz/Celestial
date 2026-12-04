@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai29_set 0
+scoreboard players set @s genshin_ai29_slot 0
+scoreboard players set @s genshin_ai29_main 0
+scoreboard players set @s genshin_ai29_mv 0
+scoreboard players set @s genshin_ai29_lv 0
+scoreboard players set @s genshin_ai29_n 0
+scoreboard players set @s genshin_ai29_s1 0
+scoreboard players set @s genshin_ai29_v1 0
+scoreboard players set @s genshin_ai29_s2 0
+scoreboard players set @s genshin_ai29_v2 0
+scoreboard players set @s genshin_ai29_s3 0
+scoreboard players set @s genshin_ai29_v3 0
+scoreboard players set @s genshin_ai29_s4 0
+scoreboard players set @s genshin_ai29_v4 0
+scoreboard players set @s genshin_ai29_eqby 0
+scoreboard players set @s genshin_ai29_kind 0

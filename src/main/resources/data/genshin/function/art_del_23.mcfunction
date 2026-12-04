@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai23_set 0
+scoreboard players set @s genshin_ai23_slot 0
+scoreboard players set @s genshin_ai23_main 0
+scoreboard players set @s genshin_ai23_mv 0
+scoreboard players set @s genshin_ai23_lv 0
+scoreboard players set @s genshin_ai23_n 0
+scoreboard players set @s genshin_ai23_s1 0
+scoreboard players set @s genshin_ai23_v1 0
+scoreboard players set @s genshin_ai23_s2 0
+scoreboard players set @s genshin_ai23_v2 0
+scoreboard players set @s genshin_ai23_s3 0
+scoreboard players set @s genshin_ai23_v3 0
+scoreboard players set @s genshin_ai23_s4 0
+scoreboard players set @s genshin_ai23_v4 0
+scoreboard players set @s genshin_ai23_eqby 0
+scoreboard players set @s genshin_ai23_kind 0

@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai40_set 0
+scoreboard players set @s genshin_ai40_slot 0
+scoreboard players set @s genshin_ai40_main 0
+scoreboard players set @s genshin_ai40_mv 0
+scoreboard players set @s genshin_ai40_lv 0
+scoreboard players set @s genshin_ai40_n 0
+scoreboard players set @s genshin_ai40_s1 0
+scoreboard players set @s genshin_ai40_v1 0
+scoreboard players set @s genshin_ai40_s2 0
+scoreboard players set @s genshin_ai40_v2 0
+scoreboard players set @s genshin_ai40_s3 0
+scoreboard players set @s genshin_ai40_v3 0
+scoreboard players set @s genshin_ai40_s4 0
+scoreboard players set @s genshin_ai40_v4 0
+scoreboard players set @s genshin_ai40_eqby 0
+scoreboard players set @s genshin_ai40_kind 0

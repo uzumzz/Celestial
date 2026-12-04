@@ -1,0 +1,2 @@
+scoreboard players add @s genshin_wi71_lv 1
+function genshin:wep_item_calc_71

@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai28_set 0
+scoreboard players set @s genshin_ai28_slot 0
+scoreboard players set @s genshin_ai28_main 0
+scoreboard players set @s genshin_ai28_mv 0
+scoreboard players set @s genshin_ai28_lv 0
+scoreboard players set @s genshin_ai28_n 0
+scoreboard players set @s genshin_ai28_s1 0
+scoreboard players set @s genshin_ai28_v1 0
+scoreboard players set @s genshin_ai28_s2 0
+scoreboard players set @s genshin_ai28_v2 0
+scoreboard players set @s genshin_ai28_s3 0
+scoreboard players set @s genshin_ai28_v3 0
+scoreboard players set @s genshin_ai28_s4 0
+scoreboard players set @s genshin_ai28_v4 0
+scoreboard players set @s genshin_ai28_eqby 0
+scoreboard players set @s genshin_ai28_kind 0

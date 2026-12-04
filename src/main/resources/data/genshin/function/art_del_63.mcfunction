@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai63_set 0
+scoreboard players set @s genshin_ai63_slot 0
+scoreboard players set @s genshin_ai63_main 0
+scoreboard players set @s genshin_ai63_mv 0
+scoreboard players set @s genshin_ai63_lv 0
+scoreboard players set @s genshin_ai63_n 0
+scoreboard players set @s genshin_ai63_s1 0
+scoreboard players set @s genshin_ai63_v1 0
+scoreboard players set @s genshin_ai63_s2 0
+scoreboard players set @s genshin_ai63_v2 0
+scoreboard players set @s genshin_ai63_s3 0
+scoreboard players set @s genshin_ai63_v3 0
+scoreboard players set @s genshin_ai63_s4 0
+scoreboard players set @s genshin_ai63_v4 0
+scoreboard players set @s genshin_ai63_eqby 0
+scoreboard players set @s genshin_ai63_kind 0

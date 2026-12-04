@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai34_set 0
+scoreboard players set @s genshin_ai34_slot 0
+scoreboard players set @s genshin_ai34_main 0
+scoreboard players set @s genshin_ai34_mv 0
+scoreboard players set @s genshin_ai34_lv 0
+scoreboard players set @s genshin_ai34_n 0
+scoreboard players set @s genshin_ai34_s1 0
+scoreboard players set @s genshin_ai34_v1 0
+scoreboard players set @s genshin_ai34_s2 0
+scoreboard players set @s genshin_ai34_v2 0
+scoreboard players set @s genshin_ai34_s3 0
+scoreboard players set @s genshin_ai34_v3 0
+scoreboard players set @s genshin_ai34_s4 0
+scoreboard players set @s genshin_ai34_v4 0
+scoreboard players set @s genshin_ai34_eqby 0
+scoreboard players set @s genshin_ai34_kind 0

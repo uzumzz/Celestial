@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai59_set 0
+scoreboard players set @s genshin_ai59_slot 0
+scoreboard players set @s genshin_ai59_main 0
+scoreboard players set @s genshin_ai59_mv 0
+scoreboard players set @s genshin_ai59_lv 0
+scoreboard players set @s genshin_ai59_n 0
+scoreboard players set @s genshin_ai59_s1 0
+scoreboard players set @s genshin_ai59_v1 0
+scoreboard players set @s genshin_ai59_s2 0
+scoreboard players set @s genshin_ai59_v2 0
+scoreboard players set @s genshin_ai59_s3 0
+scoreboard players set @s genshin_ai59_v3 0
+scoreboard players set @s genshin_ai59_s4 0
+scoreboard players set @s genshin_ai59_v4 0
+scoreboard players set @s genshin_ai59_eqby 0
+scoreboard players set @s genshin_ai59_kind 0

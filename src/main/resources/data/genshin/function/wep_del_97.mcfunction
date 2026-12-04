@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi97_id 0
+scoreboard players set @s genshin_wi97_lv 0
+scoreboard players set @s genshin_wi97_asc 0
+scoreboard players set @s genshin_wi97_ref 0
+scoreboard players set @s genshin_wi97_atk 0
+scoreboard players set @s genshin_wi97_sub 0
+scoreboard players set @s genshin_wi97_sid 0
+scoreboard players set @s genshin_wi97_eqby 0
+scoreboard players set @s genshin_wi97_rar 0
+scoreboard players set @s genshin_wi97_wtype 0

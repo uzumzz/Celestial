@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai93_set 0
+scoreboard players set @s genshin_ai93_slot 0
+scoreboard players set @s genshin_ai93_main 0
+scoreboard players set @s genshin_ai93_mv 0
+scoreboard players set @s genshin_ai93_lv 0
+scoreboard players set @s genshin_ai93_n 0
+scoreboard players set @s genshin_ai93_s1 0
+scoreboard players set @s genshin_ai93_v1 0
+scoreboard players set @s genshin_ai93_s2 0
+scoreboard players set @s genshin_ai93_v2 0
+scoreboard players set @s genshin_ai93_s3 0
+scoreboard players set @s genshin_ai93_v3 0
+scoreboard players set @s genshin_ai93_s4 0
+scoreboard players set @s genshin_ai93_v4 0
+scoreboard players set @s genshin_ai93_eqby 0
+scoreboard players set @s genshin_ai93_kind 0

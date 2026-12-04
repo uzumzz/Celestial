@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai44_set 0
+scoreboard players set @s genshin_ai44_slot 0
+scoreboard players set @s genshin_ai44_main 0
+scoreboard players set @s genshin_ai44_mv 0
+scoreboard players set @s genshin_ai44_lv 0
+scoreboard players set @s genshin_ai44_n 0
+scoreboard players set @s genshin_ai44_s1 0
+scoreboard players set @s genshin_ai44_v1 0
+scoreboard players set @s genshin_ai44_s2 0
+scoreboard players set @s genshin_ai44_v2 0
+scoreboard players set @s genshin_ai44_s3 0
+scoreboard players set @s genshin_ai44_v3 0
+scoreboard players set @s genshin_ai44_s4 0
+scoreboard players set @s genshin_ai44_v4 0
+scoreboard players set @s genshin_ai44_eqby 0
+scoreboard players set @s genshin_ai44_kind 0

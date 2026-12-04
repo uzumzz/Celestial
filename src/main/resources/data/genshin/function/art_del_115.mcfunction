@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai115_set 0
+scoreboard players set @s genshin_ai115_slot 0
+scoreboard players set @s genshin_ai115_main 0
+scoreboard players set @s genshin_ai115_mv 0
+scoreboard players set @s genshin_ai115_lv 0
+scoreboard players set @s genshin_ai115_n 0
+scoreboard players set @s genshin_ai115_s1 0
+scoreboard players set @s genshin_ai115_v1 0
+scoreboard players set @s genshin_ai115_s2 0
+scoreboard players set @s genshin_ai115_v2 0
+scoreboard players set @s genshin_ai115_s3 0
+scoreboard players set @s genshin_ai115_v3 0
+scoreboard players set @s genshin_ai115_s4 0
+scoreboard players set @s genshin_ai115_v4 0
+scoreboard players set @s genshin_ai115_eqby 0
+scoreboard players set @s genshin_ai115_kind 0

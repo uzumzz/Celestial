@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai45_set 0
+scoreboard players set @s genshin_ai45_slot 0
+scoreboard players set @s genshin_ai45_main 0
+scoreboard players set @s genshin_ai45_mv 0
+scoreboard players set @s genshin_ai45_lv 0
+scoreboard players set @s genshin_ai45_n 0
+scoreboard players set @s genshin_ai45_s1 0
+scoreboard players set @s genshin_ai45_v1 0
+scoreboard players set @s genshin_ai45_s2 0
+scoreboard players set @s genshin_ai45_v2 0
+scoreboard players set @s genshin_ai45_s3 0
+scoreboard players set @s genshin_ai45_v3 0
+scoreboard players set @s genshin_ai45_s4 0
+scoreboard players set @s genshin_ai45_v4 0
+scoreboard players set @s genshin_ai45_eqby 0
+scoreboard players set @s genshin_ai45_kind 0

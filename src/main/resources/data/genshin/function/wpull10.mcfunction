@@ -1,0 +1,10 @@
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull
+function genshin:wpull

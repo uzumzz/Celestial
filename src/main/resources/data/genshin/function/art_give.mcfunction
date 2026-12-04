@@ -1,0 +1,2 @@
+function genshin:art_gen
+function genshin:art_after_change

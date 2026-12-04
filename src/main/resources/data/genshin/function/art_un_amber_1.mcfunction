@@ -1,0 +1,2 @@
+scoreboard players set @s genshin_eq1_amber 0
+function genshin:art_after_change

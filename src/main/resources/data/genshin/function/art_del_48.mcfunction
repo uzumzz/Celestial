@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai48_set 0
+scoreboard players set @s genshin_ai48_slot 0
+scoreboard players set @s genshin_ai48_main 0
+scoreboard players set @s genshin_ai48_mv 0
+scoreboard players set @s genshin_ai48_lv 0
+scoreboard players set @s genshin_ai48_n 0
+scoreboard players set @s genshin_ai48_s1 0
+scoreboard players set @s genshin_ai48_v1 0
+scoreboard players set @s genshin_ai48_s2 0
+scoreboard players set @s genshin_ai48_v2 0
+scoreboard players set @s genshin_ai48_s3 0
+scoreboard players set @s genshin_ai48_v3 0
+scoreboard players set @s genshin_ai48_s4 0
+scoreboard players set @s genshin_ai48_v4 0
+scoreboard players set @s genshin_ai48_eqby 0
+scoreboard players set @s genshin_ai48_kind 0

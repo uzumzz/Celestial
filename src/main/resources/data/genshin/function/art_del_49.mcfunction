@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai49_set 0
+scoreboard players set @s genshin_ai49_slot 0
+scoreboard players set @s genshin_ai49_main 0
+scoreboard players set @s genshin_ai49_mv 0
+scoreboard players set @s genshin_ai49_lv 0
+scoreboard players set @s genshin_ai49_n 0
+scoreboard players set @s genshin_ai49_s1 0
+scoreboard players set @s genshin_ai49_v1 0
+scoreboard players set @s genshin_ai49_s2 0
+scoreboard players set @s genshin_ai49_v2 0
+scoreboard players set @s genshin_ai49_s3 0
+scoreboard players set @s genshin_ai49_v3 0
+scoreboard players set @s genshin_ai49_s4 0
+scoreboard players set @s genshin_ai49_v4 0
+scoreboard players set @s genshin_ai49_eqby 0
+scoreboard players set @s genshin_ai49_kind 0

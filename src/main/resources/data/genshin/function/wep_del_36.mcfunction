@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi36_id 0
+scoreboard players set @s genshin_wi36_lv 0
+scoreboard players set @s genshin_wi36_asc 0
+scoreboard players set @s genshin_wi36_ref 0
+scoreboard players set @s genshin_wi36_atk 0
+scoreboard players set @s genshin_wi36_sub 0
+scoreboard players set @s genshin_wi36_sid 0
+scoreboard players set @s genshin_wi36_eqby 0
+scoreboard players set @s genshin_wi36_rar 0
+scoreboard players set @s genshin_wi36_wtype 0

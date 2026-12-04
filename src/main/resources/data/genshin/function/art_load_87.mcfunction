@@ -1,0 +1,11 @@
+scoreboard players operation @s genshin_gmain = @s genshin_ai87_main
+scoreboard players operation @s genshin_glv = @s genshin_ai87_lv
+scoreboard players operation @s genshin_gn = @s genshin_ai87_n
+scoreboard players operation @s genshin_gs1 = @s genshin_ai87_s1
+scoreboard players operation @s genshin_gs2 = @s genshin_ai87_s2
+scoreboard players operation @s genshin_gs3 = @s genshin_ai87_s3
+scoreboard players operation @s genshin_gs4 = @s genshin_ai87_s4
+scoreboard players operation @s genshin_gv1 = @s genshin_ai87_v1
+scoreboard players operation @s genshin_gv2 = @s genshin_ai87_v2
+scoreboard players operation @s genshin_gv3 = @s genshin_ai87_v3
+scoreboard players operation @s genshin_gv4 = @s genshin_ai87_v4

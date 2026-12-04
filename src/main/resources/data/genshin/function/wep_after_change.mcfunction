@@ -1,0 +1,3 @@
+function genshin:art_after_change
+function genshin:wep_eqby
+function genshin:wep_sel_refresh

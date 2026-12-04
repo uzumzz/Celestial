@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai1_set 0
+scoreboard players set @s genshin_ai1_slot 0
+scoreboard players set @s genshin_ai1_main 0
+scoreboard players set @s genshin_ai1_mv 0
+scoreboard players set @s genshin_ai1_lv 0
+scoreboard players set @s genshin_ai1_n 0
+scoreboard players set @s genshin_ai1_s1 0
+scoreboard players set @s genshin_ai1_v1 0
+scoreboard players set @s genshin_ai1_s2 0
+scoreboard players set @s genshin_ai1_v2 0
+scoreboard players set @s genshin_ai1_s3 0
+scoreboard players set @s genshin_ai1_v3 0
+scoreboard players set @s genshin_ai1_s4 0
+scoreboard players set @s genshin_ai1_v4 0
+scoreboard players set @s genshin_ai1_eqby 0
+scoreboard players set @s genshin_ai1_kind 0

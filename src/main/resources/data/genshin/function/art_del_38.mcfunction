@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai38_set 0
+scoreboard players set @s genshin_ai38_slot 0
+scoreboard players set @s genshin_ai38_main 0
+scoreboard players set @s genshin_ai38_mv 0
+scoreboard players set @s genshin_ai38_lv 0
+scoreboard players set @s genshin_ai38_n 0
+scoreboard players set @s genshin_ai38_s1 0
+scoreboard players set @s genshin_ai38_v1 0
+scoreboard players set @s genshin_ai38_s2 0
+scoreboard players set @s genshin_ai38_v2 0
+scoreboard players set @s genshin_ai38_s3 0
+scoreboard players set @s genshin_ai38_v3 0
+scoreboard players set @s genshin_ai38_s4 0
+scoreboard players set @s genshin_ai38_v4 0
+scoreboard players set @s genshin_ai38_eqby 0
+scoreboard players set @s genshin_ai38_kind 0

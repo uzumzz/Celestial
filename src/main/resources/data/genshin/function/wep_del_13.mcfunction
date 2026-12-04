@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi13_id 0
+scoreboard players set @s genshin_wi13_lv 0
+scoreboard players set @s genshin_wi13_asc 0
+scoreboard players set @s genshin_wi13_ref 0
+scoreboard players set @s genshin_wi13_atk 0
+scoreboard players set @s genshin_wi13_sub 0
+scoreboard players set @s genshin_wi13_sid 0
+scoreboard players set @s genshin_wi13_eqby 0
+scoreboard players set @s genshin_wi13_rar 0
+scoreboard players set @s genshin_wi13_wtype 0

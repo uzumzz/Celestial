@@ -1,0 +1,10 @@
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max
+function genshin:art_give_max

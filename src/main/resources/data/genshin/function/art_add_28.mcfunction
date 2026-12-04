@@ -1,0 +1,65 @@
+scoreboard players operation @s genshin_gcset = @s genshin_ai28_set
+scoreboard players operation @s genshin_gclv = @s genshin_ai28_lv
+execute if score @s genshin_ai28_set matches 1 run scoreboard players add @s genshin_setc1 1
+execute if score @s genshin_ai28_set matches 2 run scoreboard players add @s genshin_setc2 1
+execute if score @s genshin_ai28_set matches 3 run scoreboard players add @s genshin_setc3 1
+execute if score @s genshin_ai28_set matches 4 run scoreboard players add @s genshin_setc4 1
+execute if score @s genshin_ai28_set matches 5 run scoreboard players add @s genshin_setc5 1
+execute if score @s genshin_ai28_main matches 1 run scoreboard players operation @s genshin_acc1 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 2 run scoreboard players operation @s genshin_acc2 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 4 run scoreboard players operation @s genshin_acc4 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 5 run scoreboard players operation @s genshin_acc5 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 6 run scoreboard players operation @s genshin_acc6 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 7 run scoreboard players operation @s genshin_acc7 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 8 run scoreboard players operation @s genshin_acc8 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 9 run scoreboard players operation @s genshin_acc9 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 10 run scoreboard players operation @s genshin_acc10 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 11 run scoreboard players operation @s genshin_acc11 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 12 run scoreboard players operation @s genshin_acc12 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 13 run scoreboard players operation @s genshin_acc13 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 14 run scoreboard players operation @s genshin_acc14 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 15 run scoreboard players operation @s genshin_acc15 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 16 run scoreboard players operation @s genshin_acc16 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 17 run scoreboard players operation @s genshin_acc17 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 18 run scoreboard players operation @s genshin_acc18 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_main matches 19 run scoreboard players operation @s genshin_acc19 += @s genshin_ai28_mv
+execute if score @s genshin_ai28_s1 matches 1 run scoreboard players operation @s genshin_acc1 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 2 run scoreboard players operation @s genshin_acc2 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 3 run scoreboard players operation @s genshin_acc3 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 4 run scoreboard players operation @s genshin_acc4 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 5 run scoreboard players operation @s genshin_acc5 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 6 run scoreboard players operation @s genshin_acc6 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 7 run scoreboard players operation @s genshin_acc7 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 8 run scoreboard players operation @s genshin_acc8 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 9 run scoreboard players operation @s genshin_acc9 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s1 matches 10 run scoreboard players operation @s genshin_acc10 += @s genshin_ai28_v1
+execute if score @s genshin_ai28_s2 matches 1 run scoreboard players operation @s genshin_acc1 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 2 run scoreboard players operation @s genshin_acc2 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 3 run scoreboard players operation @s genshin_acc3 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 4 run scoreboard players operation @s genshin_acc4 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 5 run scoreboard players operation @s genshin_acc5 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 6 run scoreboard players operation @s genshin_acc6 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 7 run scoreboard players operation @s genshin_acc7 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 8 run scoreboard players operation @s genshin_acc8 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 9 run scoreboard players operation @s genshin_acc9 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s2 matches 10 run scoreboard players operation @s genshin_acc10 += @s genshin_ai28_v2
+execute if score @s genshin_ai28_s3 matches 1 run scoreboard players operation @s genshin_acc1 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 2 run scoreboard players operation @s genshin_acc2 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 3 run scoreboard players operation @s genshin_acc3 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 4 run scoreboard players operation @s genshin_acc4 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 5 run scoreboard players operation @s genshin_acc5 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 6 run scoreboard players operation @s genshin_acc6 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 7 run scoreboard players operation @s genshin_acc7 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 8 run scoreboard players operation @s genshin_acc8 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 9 run scoreboard players operation @s genshin_acc9 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s3 matches 10 run scoreboard players operation @s genshin_acc10 += @s genshin_ai28_v3
+execute if score @s genshin_ai28_s4 matches 1 run scoreboard players operation @s genshin_acc1 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 2 run scoreboard players operation @s genshin_acc2 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 3 run scoreboard players operation @s genshin_acc3 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 4 run scoreboard players operation @s genshin_acc4 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 5 run scoreboard players operation @s genshin_acc5 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 6 run scoreboard players operation @s genshin_acc6 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 7 run scoreboard players operation @s genshin_acc7 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 8 run scoreboard players operation @s genshin_acc8 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 9 run scoreboard players operation @s genshin_acc9 += @s genshin_ai28_v4
+execute if score @s genshin_ai28_s4 matches 10 run scoreboard players operation @s genshin_acc10 += @s genshin_ai28_v4

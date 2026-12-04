@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai87_set 0
+scoreboard players set @s genshin_ai87_slot 0
+scoreboard players set @s genshin_ai87_main 0
+scoreboard players set @s genshin_ai87_mv 0
+scoreboard players set @s genshin_ai87_lv 0
+scoreboard players set @s genshin_ai87_n 0
+scoreboard players set @s genshin_ai87_s1 0
+scoreboard players set @s genshin_ai87_v1 0
+scoreboard players set @s genshin_ai87_s2 0
+scoreboard players set @s genshin_ai87_v2 0
+scoreboard players set @s genshin_ai87_s3 0
+scoreboard players set @s genshin_ai87_v3 0
+scoreboard players set @s genshin_ai87_s4 0
+scoreboard players set @s genshin_ai87_v4 0
+scoreboard players set @s genshin_ai87_eqby 0
+scoreboard players set @s genshin_ai87_kind 0

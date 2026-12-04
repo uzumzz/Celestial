@@ -1,0 +1,5083 @@
+{
+  "widgets": [
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_in_68x18.png",
+      "texture_width": 68,
+      "texture_height": 18,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 15,
+        "y": -33,
+        "width": 68,
+        "height": 18,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_1"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_1"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_1"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_ac_80x22.png",
+      "texture_width": 80,
+      "texture_height": 22,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 5,
+        "y": -33,
+        "width": 80,
+        "height": 22,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_arrow_5x7.png",
+      "texture_width": 5,
+      "texture_height": 7,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 39,
+        "y": -33,
+        "width": 5,
+        "height": 7,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": -33,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_1"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_1"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_1"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_dim_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": -33,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_1"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "1",
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "middle_left",
+        "x": 90,
+        "y": -33,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 29,
+        "y": -33,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 7,
+        "y": -33,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": -33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": -33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 17,
+        "y": -33,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": -33,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": -33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": -33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 23,
+        "y": -33,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": -33,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 61,
+        "y": -33,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 47,
+        "y": -33,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_1"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_in_68x18.png",
+      "texture_width": 68,
+      "texture_height": 18,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 15,
+        "y": -11,
+        "width": 68,
+        "height": 18,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_2"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_2"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_2"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_ac_80x22.png",
+      "texture_width": 80,
+      "texture_height": 22,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 5,
+        "y": -11,
+        "width": 80,
+        "height": 22,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_arrow_5x7.png",
+      "texture_width": 5,
+      "texture_height": 7,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 39,
+        "y": -11,
+        "width": 5,
+        "height": 7,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": -11,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_2"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_2"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_2"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_dim_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": -11,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_2"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "2",
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "middle_left",
+        "x": 90,
+        "y": -11,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 29,
+        "y": -11,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 7,
+        "y": -11,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": -11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": -11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 17,
+        "y": -11,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": -11,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": -11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": -11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 23,
+        "y": -11,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": -11,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 61,
+        "y": -11,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 47,
+        "y": -11,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_2"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_in_68x18.png",
+      "texture_width": 68,
+      "texture_height": 18,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 15,
+        "y": 11,
+        "width": 68,
+        "height": 18,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_3"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_3"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_3"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_ac_80x22.png",
+      "texture_width": 80,
+      "texture_height": 22,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 5,
+        "y": 11,
+        "width": 80,
+        "height": 22,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_arrow_5x7.png",
+      "texture_width": 5,
+      "texture_height": 7,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 39,
+        "y": 11,
+        "width": 5,
+        "height": 7,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": 11,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_3"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_3"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_3"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_dim_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": 11,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_3"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "3",
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "middle_left",
+        "x": 90,
+        "y": 11,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 29,
+        "y": 11,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 7,
+        "y": 11,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 17,
+        "y": 11,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": 11,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 23,
+        "y": 11,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": 11,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 61,
+        "y": 11,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 47,
+        "y": 11,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_3"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_in_68x18.png",
+      "texture_width": 68,
+      "texture_height": 18,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 15,
+        "y": 33,
+        "width": 68,
+        "height": 18,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_4"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_4"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_4"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_band_ac_80x22.png",
+      "texture_width": 80,
+      "texture_height": 22,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 5,
+        "y": 33,
+        "width": 80,
+        "height": 22,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_arrow_5x7.png",
+      "texture_width": 5,
+      "texture_height": 7,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 39,
+        "y": 33,
+        "width": 5,
+        "height": 7,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": 33,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:or",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                }
+              ]
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:or",
+                "conditions": [
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_4"
+                        },
+                        "operator": "equals",
+                        "compare_to": "amber"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_amber"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_4"
+                        },
+                        "operator": "equals",
+                        "compare_to": "barbara"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_barbara"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "palladium:and",
+                    "conditions": [
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:slot_4"
+                        },
+                        "operator": "equals",
+                        "compare_to": "fischl"
+                      },
+                      {
+                        "type": "palladium:string_comparison",
+                        "value": {
+                          "type": "palladium:string_data_attachment",
+                          "attachment": "genshin:active_fischl"
+                        },
+                        "operator": "equals",
+                        "compare_to": "on"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_badge_dim_12.png",
+      "texture_width": 12,
+      "texture_height": 12,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 87,
+        "y": 33,
+        "width": 12,
+        "height": 12,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "amber"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_amber"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "barbara"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_barbara"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            },
+            {
+              "type": "palladium:and",
+              "conditions": [
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:slot_4"
+                  },
+                  "operator": "equals",
+                  "compare_to": "fischl"
+                },
+                {
+                  "type": "palladium:string_comparison",
+                  "value": {
+                    "type": "palladium:string_data_attachment",
+                    "attachment": "genshin:active_fischl"
+                  },
+                  "operator": "equals",
+                  "compare_to": "on"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "4",
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "middle_left",
+        "x": 90,
+        "y": 33,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 29,
+        "y": 33,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Amber",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 7,
+        "y": 33,
+        "width": 40,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": 33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_amber"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": 33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "amber"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 17,
+        "y": 33,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Barbara",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": 33,
+        "width": 52,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 63,
+        "y": 33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_barbara"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:heart_of_the_sea"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 49,
+        "y": 33,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "barbara"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 23,
+        "y": 33,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Fischl",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 3,
+        "y": 33,
+        "width": 46,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 61,
+        "y": 33,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:not",
+              "conditions": {
+                "type": "palladium:string_comparison",
+                "value": {
+                  "type": "palladium:string_data_attachment",
+                  "attachment": "genshin:active_fischl"
+                },
+                "operator": "equals",
+                "compare_to": "on"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/portraits/fischl_20.png",
+      "texture_width": 20,
+      "texture_height": 20,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 47,
+        "y": 33,
+        "width": 20,
+        "height": 20,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:slot_4"
+              },
+              "operator": "equals",
+              "compare_to": "fischl"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_ring_30.png",
+      "texture_width": 30,
+      "texture_height": 30,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -84,
+        "y": -46,
+        "width": 30,
+        "height": 30,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:fire_charge"
+        }
+      },
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -91,
+        "y": -53,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_amber"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_e_cd.png",
+      "texture_width": 30,
+      "texture_height": 30,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -84,
+        "y": -46,
+        "width": 30,
+        "height": 30,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:ability_on_cooldown",
+              "ability": "genshin:party#amber_skill"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:note_block"
+        }
+      },
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -91,
+        "y": -53,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_e_cd.png",
+      "texture_width": 30,
+      "texture_height": 30,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -84,
+        "y": -46,
+        "width": 30,
+        "height": 30,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:ability_on_cooldown",
+              "ability": "genshin:party#barbara_skill"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:lightning_rod"
+        }
+      },
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -91,
+        "y": -53,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_e_cd.png",
+      "texture_width": 30,
+      "texture_height": 30,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -84,
+        "y": -46,
+        "width": 30,
+        "height": 30,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:ability_on_cooldown",
+              "ability": "genshin:party#fischl_skill"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_key_tab.png",
+      "texture_width": 14,
+      "texture_height": 11,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -92,
+        "y": -32,
+        "width": 14,
+        "height": 11,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": {
+        "keybind": "key.palladium.ability_3"
+      },
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -92,
+        "y": -32,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_ring_40.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:progress_bar",
+      "value": {
+        "type": "palladium:energy_bar",
+        "energy_bar": "genshin:party#elemental_energy"
+      },
+      "max_value": 300,
+      "direction": "bottom_to_top",
+      "filled_texture": "genshin:textures/gui/hud_q_fill.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_q_glow.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:energy_bar",
+              "energy_bar": "genshin:party#elemental_energy",
+              "min": 300
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:blaze_powder"
+        }
+      },
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -48,
+        "y": -58,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_amber"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_q_cd.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_amber"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:ability_on_cooldown",
+              "ability": "genshin:party#amber_burst"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_q_glow.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:energy_bar",
+              "energy_bar": "genshin:party#elemental_energy",
+              "min": 240
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:glistering_melon_slice"
+        }
+      },
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -48,
+        "y": -58,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_barbara"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_q_cd.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:ability_on_cooldown",
+              "ability": "genshin:party#barbara_burst"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_q_glow.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:energy_bar",
+              "energy_bar": "genshin:party#elemental_energy",
+              "min": 300
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:glow_ink_sac"
+        }
+      },
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -48,
+        "y": -58,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:string_comparison",
+          "value": {
+            "type": "palladium:string_data_attachment",
+            "attachment": "genshin:active_fischl"
+          },
+          "operator": "equals",
+          "compare_to": "on"
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_q_cd.png",
+      "texture_width": 40,
+      "texture_height": 40,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -36,
+        "y": -46,
+        "width": 40,
+        "height": 40,
+        "visibility": {
+          "type": "palladium:and",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:active_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "on"
+            },
+            {
+              "type": "palladium:ability_on_cooldown",
+              "ability": "genshin:party#fischl_burst"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_key_tab.png",
+      "texture_width": 14,
+      "texture_height": 11,
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -49,
+        "y": -32,
+        "width": 14,
+        "height": 11,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": {
+        "keybind": "key.palladium.ability_4"
+      },
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "bottom_right",
+        "x": -49,
+        "y": -32,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_ring_28.png",
+      "texture_width": 28,
+      "texture_height": 28,
+      "properties": {
+        "alignment": "top_left",
+        "x": 8,
+        "y": 8,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:nether_star"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 14,
+        "y": 14,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_key_tab.png",
+      "texture_width": 14,
+      "texture_height": 11,
+      "properties": {
+        "alignment": "top_left",
+        "x": 15,
+        "y": 39,
+        "width": 14,
+        "height": 11
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": {
+        "keybind": "key.palladium.ability_2"
+      },
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "top_left",
+        "x": 19,
+        "y": 40,
+        "width": 10,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_ring_24.png",
+      "texture_width": 24,
+      "texture_height": 24,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 8,
+        "y": 63,
+        "width": 24,
+        "height": 24,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:ender_pearl"
+        }
+      },
+      "properties": {
+        "alignment": "middle_left",
+        "x": 12,
+        "y": 63,
+        "width": 16,
+        "height": 16,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:blit",
+      "texture": "genshin:textures/gui/hud_key_tab.png",
+      "texture_width": 14,
+      "texture_height": 11,
+      "properties": {
+        "alignment": "middle_left",
+        "x": 13,
+        "y": 83,
+        "width": 14,
+        "height": 11,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": {
+        "keybind": "key.palladium.ability_1"
+      },
+      "color": "#2a2a35",
+      "properties": {
+        "alignment": "middle_left",
+        "x": 17,
+        "y": 84,
+        "width": 10,
+        "height": 10,
+        "visibility": {
+          "type": "palladium:or",
+          "conditions": [
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_amber"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_barbara"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            },
+            {
+              "type": "palladium:string_comparison",
+              "value": {
+                "type": "palladium:string_data_attachment",
+                "attachment": "genshin:status_fischl"
+              },
+              "operator": "equals",
+              "compare_to": "team"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

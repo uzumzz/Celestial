@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi70_id 0
+scoreboard players set @s genshin_wi70_lv 0
+scoreboard players set @s genshin_wi70_asc 0
+scoreboard players set @s genshin_wi70_ref 0
+scoreboard players set @s genshin_wi70_atk 0
+scoreboard players set @s genshin_wi70_sub 0
+scoreboard players set @s genshin_wi70_sid 0
+scoreboard players set @s genshin_wi70_eqby 0
+scoreboard players set @s genshin_wi70_rar 0
+scoreboard players set @s genshin_wi70_wtype 0

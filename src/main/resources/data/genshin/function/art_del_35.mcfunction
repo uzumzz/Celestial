@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai35_set 0
+scoreboard players set @s genshin_ai35_slot 0
+scoreboard players set @s genshin_ai35_main 0
+scoreboard players set @s genshin_ai35_mv 0
+scoreboard players set @s genshin_ai35_lv 0
+scoreboard players set @s genshin_ai35_n 0
+scoreboard players set @s genshin_ai35_s1 0
+scoreboard players set @s genshin_ai35_v1 0
+scoreboard players set @s genshin_ai35_s2 0
+scoreboard players set @s genshin_ai35_v2 0
+scoreboard players set @s genshin_ai35_s3 0
+scoreboard players set @s genshin_ai35_v3 0
+scoreboard players set @s genshin_ai35_s4 0
+scoreboard players set @s genshin_ai35_v4 0
+scoreboard players set @s genshin_ai35_eqby 0
+scoreboard players set @s genshin_ai35_kind 0

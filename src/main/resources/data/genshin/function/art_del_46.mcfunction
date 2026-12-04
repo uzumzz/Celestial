@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai46_set 0
+scoreboard players set @s genshin_ai46_slot 0
+scoreboard players set @s genshin_ai46_main 0
+scoreboard players set @s genshin_ai46_mv 0
+scoreboard players set @s genshin_ai46_lv 0
+scoreboard players set @s genshin_ai46_n 0
+scoreboard players set @s genshin_ai46_s1 0
+scoreboard players set @s genshin_ai46_v1 0
+scoreboard players set @s genshin_ai46_s2 0
+scoreboard players set @s genshin_ai46_v2 0
+scoreboard players set @s genshin_ai46_s3 0
+scoreboard players set @s genshin_ai46_v3 0
+scoreboard players set @s genshin_ai46_s4 0
+scoreboard players set @s genshin_ai46_v4 0
+scoreboard players set @s genshin_ai46_eqby 0
+scoreboard players set @s genshin_ai46_kind 0

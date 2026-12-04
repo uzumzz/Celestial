@@ -1,0 +1,4792 @@
+{
+  "width": 215,
+  "height": 241,
+  "background": {
+    "type": "palladium:texture",
+    "texture": "genshin:textures/gui/hub_215x241.png",
+    "width": 215,
+    "height": 241
+  },
+  "widgets": [
+    {
+      "type": "palladium:player_display",
+      "follow_mouse": true,
+      "scale": 18.0,
+      "properties": {
+        "alignment": "top_left",
+        "x": 2,
+        "y": 2,
+        "width": 34,
+        "height": 50
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Traveler",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 44,
+        "y": 6,
+        "width": 100,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Paimon Menu",
+      "color": "#d7d9ff",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 44,
+        "y": 18,
+        "width": 100,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:nether_star"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 44,
+        "y": 32,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "0",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 0
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "1",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 1
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "2",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 2
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "3",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 3
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "4",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 4
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "5",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 5
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "6",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 6
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "7",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 7
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "8",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 8
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "9",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 9
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "10",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 10
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "11",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 11
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "12",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 12
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "13",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 13
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "14",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 14
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "15",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 15
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "16",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 16
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "17",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 17
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "18",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 18
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "19",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 19
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "20",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 20
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "21",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 21
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "22",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 22
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "23",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 23
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "24",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 24
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "25",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 25
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "26",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 26
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "27",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 27
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "28",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 28
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "29",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 29
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "30",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 30
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "31",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 31
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "32",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 32
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "33",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 33
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "34",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 34
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "35",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 35
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "36",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 36
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "37",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 37
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "38",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 38
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "39",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 39
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "40",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 40
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "41",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 41
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "42",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 42
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "43",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 43
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "44",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 44
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "45",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 45
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "46",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 46
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "47",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 47
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "48",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 48
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "49",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 49
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "50",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 50
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "51",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 51
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "52",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 52
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "53",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 53
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "54",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 54
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "55",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 55
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "56",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 56
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "57",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 57
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "58",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 58
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "59",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 59
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "60",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 60
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "61",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 61
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "62",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 62
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "63",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 63
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "64",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 64
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "65",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 65
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "66",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 66
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "67",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 67
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "68",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 68
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "69",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 69
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "70",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 70
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "71",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 71
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "72",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 72
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "73",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 73
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "74",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 74
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "75",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 75
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "76",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 76
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "77",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 77
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "78",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 78
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "79",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 79
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "80",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 80
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "81",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 81
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "82",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 82
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "83",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 83
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "84",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 84
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "85",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 85
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "86",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 86
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "87",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 87
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "88",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 88
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "89",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 89
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "91",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 91
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "92",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 92
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "93",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 93
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "94",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 94
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "95",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 95
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "96",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 96
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "97",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 97
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "98",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 98
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "99",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 99
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "99+",
+      "color": "#bfe3ff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 64,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:fates",
+            "fallback": 0
+          },
+          "operator": ">",
+          "compare_to": 99
+        }
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:amethyst_shard"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 98,
+        "y": 32,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "0",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 0
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "1",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 1
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "2",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 2
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "3",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 3
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "4",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 4
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "5",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 5
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "6",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 6
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "7",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 7
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "8",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 8
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "9",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 9
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "10",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 10
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "11",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 11
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "12",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 12
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "13",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 13
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "14",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 14
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "15",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 15
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "16",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 16
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "17",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 17
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "18",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 18
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "19",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 19
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "20",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 20
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "21",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 21
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "22",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 22
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "23",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 23
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "24",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 24
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "25",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 25
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "26",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 26
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "27",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 27
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "28",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 28
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "29",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 29
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "30",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 30
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "31",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 31
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "32",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 32
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "33",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 33
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "34",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 34
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "35",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 35
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "36",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 36
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "37",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 37
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "38",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 38
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "39",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 39
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "40",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 40
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "41",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 41
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "42",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 42
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "43",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 43
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "44",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 44
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "45",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 45
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "46",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 46
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "47",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 47
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "48",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 48
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "49",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 49
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "50",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 50
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "51",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 51
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "52",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 52
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "53",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 53
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "54",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 54
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "55",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 55
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "56",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 56
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "57",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 57
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "58",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 58
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "59",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 59
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "60",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 60
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "61",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 61
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "62",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 62
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "63",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 63
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "64",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 64
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "65",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 65
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "66",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 66
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "67",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 67
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "68",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 68
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "69",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 69
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "70",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 70
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "71",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 71
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "72",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 72
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "73",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 73
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "74",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 74
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "75",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 75
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "76",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 76
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "77",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 77
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "78",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 78
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "79",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 79
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "80",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 80
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "81",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 81
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "82",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 82
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "83",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 83
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "84",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 84
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "85",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 85
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "86",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 86
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "87",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 87
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "88",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 88
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "89",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 89
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "90",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 90
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "91",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 91
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "92",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 92
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "93",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 93
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "94",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 94
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "95",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 95
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "96",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 96
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "97",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 97
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "98",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 98
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "99",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": "=",
+          "compare_to": 99
+        }
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "99+",
+      "color": "#e3ccff",
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 36,
+        "width": 40,
+        "visibility": {
+          "type": "palladium:number_comparison",
+          "value": {
+            "type": "palladium:integer_data_attachment",
+            "attachment": "genshin:glitter",
+            "fallback": 0
+          },
+          "operator": ">",
+          "compare_to": 99
+        }
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46.png",
+          "width": 48,
+          "height": 46
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46_hot.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 60,
+        "width": 48,
+        "height": 46
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:wish"
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:nether_star"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 16,
+        "y": 66,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Wish",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 12,
+        "y": 86,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46.png",
+          "width": 48,
+          "height": 46
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46_hot.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 51,
+        "y": 60,
+        "width": 48,
+        "height": 46
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:team"
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:player_head"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 67,
+        "y": 66,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Party",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 60,
+        "y": 86,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Setup",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 60,
+        "y": 96,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46.png",
+          "width": 48,
+          "height": 46
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46_hot.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 102,
+        "y": 60,
+        "width": 48,
+        "height": 46
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:characters"
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:bow"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 118,
+        "y": 66,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Roster",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 108,
+        "y": 86,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46.png",
+          "width": 48,
+          "height": 46
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46_hot.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 153,
+        "y": 60,
+        "width": 48,
+        "height": 46
+      },
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:handbook"
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:writable_book"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 169,
+        "y": 66,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Handbook",
+      "color": "#ffffff",
+      "shadow": true,
+      "properties": {
+        "alignment": "top_left",
+        "x": 154,
+        "y": 86,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46.png",
+          "width": 48,
+          "height": 46
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_48x46_hot.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 109,
+        "width": 48,
+        "height": 46
+      },
+      "close_on_press": true,
+      "action": {
+        "type": "palladium:open_screen",
+        "screen": "genshin:backpack"
+      }
+    },
+    {
+      "type": "palladium:icon",
+      "icon": {
+        "type": "palladium:item",
+        "item": {
+          "id": "minecraft:chest"
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 16,
+        "y": 115,
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "type": "palladium:text",
+      "text": "Backpack",
+      "color": "#e8e8e8",
+      "shadow": false,
+      "properties": {
+        "alignment": "top_left",
+        "x": 4,
+        "y": 135,
+        "width": 46,
+        "height": 10
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 51,
+        "y": 109,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 102,
+        "y": 109,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 153,
+        "y": 109,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 158,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 51,
+        "y": 158,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 102,
+        "y": 158,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "",
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_empty_48x46.png",
+          "width": 48,
+          "height": 46
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 153,
+        "y": 158,
+        "width": 48,
+        "height": 46
+      }
+    },
+    {
+      "type": "palladium:custom_button",
+      "text": "Close",
+      "close_on_press": true,
+      "background": {
+        "enabled": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_201x18.png",
+          "width": 201,
+          "height": 18
+        },
+        "highlighted": {
+          "type": "palladium:texture",
+          "texture": "genshin:textures/gui/slate_201x18_hot.png",
+          "width": 201,
+          "height": 18
+        }
+      },
+      "properties": {
+        "alignment": "top_left",
+        "x": 0,
+        "y": 209,
+        "width": 201,
+        "height": 18
+      }
+    }
+  ],
+  "alignment": "middle_left"
+}

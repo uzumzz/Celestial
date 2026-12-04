@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai30_set 0
+scoreboard players set @s genshin_ai30_slot 0
+scoreboard players set @s genshin_ai30_main 0
+scoreboard players set @s genshin_ai30_mv 0
+scoreboard players set @s genshin_ai30_lv 0
+scoreboard players set @s genshin_ai30_n 0
+scoreboard players set @s genshin_ai30_s1 0
+scoreboard players set @s genshin_ai30_v1 0
+scoreboard players set @s genshin_ai30_s2 0
+scoreboard players set @s genshin_ai30_v2 0
+scoreboard players set @s genshin_ai30_s3 0
+scoreboard players set @s genshin_ai30_v3 0
+scoreboard players set @s genshin_ai30_s4 0
+scoreboard players set @s genshin_ai30_v4 0
+scoreboard players set @s genshin_ai30_eqby 0
+scoreboard players set @s genshin_ai30_kind 0

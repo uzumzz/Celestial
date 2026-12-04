@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi44_id 0
+scoreboard players set @s genshin_wi44_lv 0
+scoreboard players set @s genshin_wi44_asc 0
+scoreboard players set @s genshin_wi44_ref 0
+scoreboard players set @s genshin_wi44_atk 0
+scoreboard players set @s genshin_wi44_sub 0
+scoreboard players set @s genshin_wi44_sid 0
+scoreboard players set @s genshin_wi44_eqby 0
+scoreboard players set @s genshin_wi44_rar 0
+scoreboard players set @s genshin_wi44_wtype 0

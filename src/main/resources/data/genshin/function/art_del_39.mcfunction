@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai39_set 0
+scoreboard players set @s genshin_ai39_slot 0
+scoreboard players set @s genshin_ai39_main 0
+scoreboard players set @s genshin_ai39_mv 0
+scoreboard players set @s genshin_ai39_lv 0
+scoreboard players set @s genshin_ai39_n 0
+scoreboard players set @s genshin_ai39_s1 0
+scoreboard players set @s genshin_ai39_v1 0
+scoreboard players set @s genshin_ai39_s2 0
+scoreboard players set @s genshin_ai39_v2 0
+scoreboard players set @s genshin_ai39_s3 0
+scoreboard players set @s genshin_ai39_v3 0
+scoreboard players set @s genshin_ai39_s4 0
+scoreboard players set @s genshin_ai39_v4 0
+scoreboard players set @s genshin_ai39_eqby 0
+scoreboard players set @s genshin_ai39_kind 0

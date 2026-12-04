@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai50_set 0
+scoreboard players set @s genshin_ai50_slot 0
+scoreboard players set @s genshin_ai50_main 0
+scoreboard players set @s genshin_ai50_mv 0
+scoreboard players set @s genshin_ai50_lv 0
+scoreboard players set @s genshin_ai50_n 0
+scoreboard players set @s genshin_ai50_s1 0
+scoreboard players set @s genshin_ai50_v1 0
+scoreboard players set @s genshin_ai50_s2 0
+scoreboard players set @s genshin_ai50_v2 0
+scoreboard players set @s genshin_ai50_s3 0
+scoreboard players set @s genshin_ai50_v3 0
+scoreboard players set @s genshin_ai50_s4 0
+scoreboard players set @s genshin_ai50_v4 0
+scoreboard players set @s genshin_ai50_eqby 0
+scoreboard players set @s genshin_ai50_kind 0

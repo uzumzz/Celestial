@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai110_set 0
+scoreboard players set @s genshin_ai110_slot 0
+scoreboard players set @s genshin_ai110_main 0
+scoreboard players set @s genshin_ai110_mv 0
+scoreboard players set @s genshin_ai110_lv 0
+scoreboard players set @s genshin_ai110_n 0
+scoreboard players set @s genshin_ai110_s1 0
+scoreboard players set @s genshin_ai110_v1 0
+scoreboard players set @s genshin_ai110_s2 0
+scoreboard players set @s genshin_ai110_v2 0
+scoreboard players set @s genshin_ai110_s3 0
+scoreboard players set @s genshin_ai110_v3 0
+scoreboard players set @s genshin_ai110_s4 0
+scoreboard players set @s genshin_ai110_v4 0
+scoreboard players set @s genshin_ai110_eqby 0
+scoreboard players set @s genshin_ai110_kind 0

@@ -1,0 +1,16 @@
+scoreboard players set @s genshin_ai33_set 0
+scoreboard players set @s genshin_ai33_slot 0
+scoreboard players set @s genshin_ai33_main 0
+scoreboard players set @s genshin_ai33_mv 0
+scoreboard players set @s genshin_ai33_lv 0
+scoreboard players set @s genshin_ai33_n 0
+scoreboard players set @s genshin_ai33_s1 0
+scoreboard players set @s genshin_ai33_v1 0
+scoreboard players set @s genshin_ai33_s2 0
+scoreboard players set @s genshin_ai33_v2 0
+scoreboard players set @s genshin_ai33_s3 0
+scoreboard players set @s genshin_ai33_v3 0
+scoreboard players set @s genshin_ai33_s4 0
+scoreboard players set @s genshin_ai33_v4 0
+scoreboard players set @s genshin_ai33_eqby 0
+scoreboard players set @s genshin_ai33_kind 0

@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi53_id 0
+scoreboard players set @s genshin_wi53_lv 0
+scoreboard players set @s genshin_wi53_asc 0
+scoreboard players set @s genshin_wi53_ref 0
+scoreboard players set @s genshin_wi53_atk 0
+scoreboard players set @s genshin_wi53_sub 0
+scoreboard players set @s genshin_wi53_sid 0
+scoreboard players set @s genshin_wi53_eqby 0
+scoreboard players set @s genshin_wi53_rar 0
+scoreboard players set @s genshin_wi53_wtype 0

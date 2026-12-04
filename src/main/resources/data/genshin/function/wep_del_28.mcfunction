@@ -1,0 +1,10 @@
+scoreboard players set @s genshin_wi28_id 0
+scoreboard players set @s genshin_wi28_lv 0
+scoreboard players set @s genshin_wi28_asc 0
+scoreboard players set @s genshin_wi28_ref 0
+scoreboard players set @s genshin_wi28_atk 0
+scoreboard players set @s genshin_wi28_sub 0
+scoreboard players set @s genshin_wi28_sid 0
+scoreboard players set @s genshin_wi28_eqby 0
+scoreboard players set @s genshin_wi28_rar 0
+scoreboard players set @s genshin_wi28_wtype 0
